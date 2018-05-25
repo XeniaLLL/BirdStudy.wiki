@@ -1,0 +1,13 @@
+String getMessage()
+String toString()
+void printStackTrace()
+最常用的异常出现调用函数
+Throwable继承object，然后有派生出Exception和Error，异常可分checked（异常）和unchecked（运行时异常），错误指的是虚拟机或者断言有问题
+
+try catch
+throws声明可能会抛出一个异常
+try {
+产生异常
+throw：抛出实际的异常给上一级
+catch：具体化异常的句柄
+finallu:对异常的最后处理，无论前面如何进行，都会执行这一步
