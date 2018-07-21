@@ -10,6 +10,7 @@
 *10 类型转换时候字符串，数值型和布尔型是不一样的，很难记，用的时候百度
 *11 正则表达式为了让子串匹配，具体查资料 
 *12 generator和yield两个的用法是， function * fun(){body} 调用的时候，var g=fun();e.next();
-*   body 里边会有数组或其他，以及yield，然后每次调用的时候遇到yield停止，返回之前的东西，然后done=false,直到没有了返回true，https://blog.csdn.net/yiifaa/article/details/77872086这个blog的yield写的很好
+ body 里边会有数组或其他，以及yield，然后每次调用的时候遇到yield停止，返回之前的东西，然后done=false,直到没有了返回true，https://blog.csdn.net/yiifaa/article/details/77872086这个blog的yield写的很好
 https://www.cnblogs.com/pigtail/p/3447660.html这一篇写的就很高深，之后学习呗
 *13 for of遍历元素或者利用键名遍历有键值对的对象， for in 遍历数组索引，而且不一定按顺序，不能是数字字符串
+*14 回调函数，以参数形式传递给另一个函数的函数
